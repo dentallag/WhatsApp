@@ -1,42 +1,74 @@
-# WhatsApp
+# WhatsApp协议 支持五段、六段、扫码、设备码登录。 IOS、安卓、WEB 协议
 
-Lightweight, zero-dependency Python utilities for working with WhatsApp click-to-chat links and exported `.txt` chat histories.
+#### 介绍
+本协议是基于安卓、IOS、WEB、WhatsApp开发、已持续更新稳定使用7年。如果列出接口没有你想要的,我们团队支持定制WhatsAPP的任何功能,只要WhatsAPP
+有,我们就能做！
 
-## Features
+现在购买即送  <b>WhatsAPPWeb协议</b>
 
-- **Click-to-Chat Link Builder**: Normalize international phone numbers and generate valid `https://wa.me/` links with URL-encoded pre-filled text.
-- **Exported Chat Stats**: Parse exported WhatsApp `.txt` logs and summarize message counts per participant.
-- **Standard Library Only**: Works out of the box on Python 3.9+ without third-party packages.
+### 支持项目
+- WhatsAPP 群发
+- WhatsAPP 注册
+- WhatsAPP 云控
+- WhatsAPP 机器人
+  
 
-## Quick Start
+不止于此,可用作任何合法项目
 
-### 1. Generate a `wa.me` link
+### 接口说明
+联系telegram:@nullptr_test
 
-```bash
-python3 wa_utils.py link "+1 415-555-0199" -m "Hello from WhatsApp utils!"
-```
+##### <font color='red'> 注：如无您需要的功能可按需付费增加。  </font>
 
-Output:
+#### 登录
+1. 普通版登录
+2. 商业版登录
+3. WEB扫码登录
+4. 配对码登录
+5. 五段数据登录
+6. 六段数据登录
+7. 五段数据导出
 
-```text
-https://wa.me/14155550199?text=Hello%20from%20WhatsApp%20utils%21
-```
+#### 消息
+1. 发送文本消息
+2. 发送图片消息
+3. 发送视频消息
+4. 发送语音消息
+5. 发送转发消息
+6. 发送名片消息
+7. 下载消息数据(媒体消息)
 
-### 2. Analyze an exported chat file
+#### 群组
+1. 创建群聊
+2. 获取群链接
+3. 添加群成员
+4. 设置群管理
+5. 获取所有成员
+6. 通过Code加入群聊
+7. 退出群聊
 
-```bash
-python3 wa_utils.py stats chat_export.txt
-```
+#### 用户
+1. 设置头像
+2. 设置昵称
+3. 设置状态
+4. 同步通讯录
+5. 获取状态
+6. 获取头像
+7. 获取个人二维码
+8. 重置二维码
+9. 扫描二维码
+10. 添加联系人
+11. 两部安全验证
+12. 获取预览小兔
+13. 设置商业类型(商业版)
+14. 获取所有商业类型(商业版)
 
-## Project Structure
+#### 动态
+1. 发送文字动态
 
-```text
-.
-├── .gitignore
-├── README.md
-└── wa_utils.py
-```
-
-## License
-
-MIT
+## 买断价格
+|  买断 | 封装版   ￥10000  | 源码版   ￥30000  | 
+| :------------: | :------------: | :------------: | 
+| 功能定制  | 否 |  是 |  
+| 服务更新  | 是 |  是 | 
+| 24小时技术支持  |  否 |  否 |  
